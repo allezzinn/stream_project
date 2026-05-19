@@ -1,0 +1,46 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block title %}Tocando Agora{% endblock %}
+
+{% block content %}
+<!-- Botão Voltar para a Lista -->
+<div style="text-align: left; margin-bottom: 15px;">
+    <a href="{% url 'musicas:lista' %}" style="color: #b0c4de; text-decoration: none; font-size: 0.9rem;">
+        <i class="fas fa-chevron-left"></i> Voltar para a lista
+    </a>
+</div>
+
+<!-- Capa do Álbum -->
+<div class="album-cover">
+    <!-- Imagem externa (URL) atual -->
+    <img src="https://images.unsplash.com/photo-1614613535308-eb5fbd3d2c17?q=80&w=500&auto=format&fit=crop" alt="Capa do Álbum">
+    
+    <!-- Exemplo se você fosse usar uma imagem local no seu diretório static: -->
+    <!-- <img src="{% static 'images/capa.jpg' %}" alt="Capa do Álbum"> -->
+</div>
+
+<!-- Informações da Música -->
+<div class="track-info">
+    <h2 class="title">Neon Nights</h2>
+    <p class="artist">Synthwave Vibe</p>
+</div>
+
+<!-- Barra de Progresso -->
+<div class="progress-container">
+    <div class="progress-bar">
+        <div class="progress"></div>
+    </div>
+    <div class="time">
+        <span class="current-time">1:20</span>
+        <span class="total-time">3:45</span>
+    </div>
+</div>
+
+<!-- Controles -->
+<div class="controls">
+    <button class="control-btn"><i class="fas fa-backward"></i></button>
+    <button class="control-btn play-btn"><i class="fas fa-pause"></i></button>
+    <button class="control-btn"><i class="fas fa-forward"></i></button>
+</div>
+{% endblock %}

@@ -1,0 +1,21 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Music App - {% block title %}Início{% endblock %}</title>
+    <!-- Caminho atualizado para a tag static do Django -->
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+    <!-- Ícones do FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <div class="music-player">
+        {% block content %}
+        {% endblock %}
+    </div>
+
+</body>
+</html>

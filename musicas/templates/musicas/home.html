@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block title %}Home{% endblock %}
+
+{% block content %}
+<div class="home-container">
+    <div class="welcome-icon">
+        <i class="fas fa-music" style="font-size: 4rem; color: #00e5ff; margin-bottom: 20px;"></i>
+    </div>
+    <h2 class="title">Seu Player</h2>
+    <p class="artist" style="margin-bottom: 30px;">Descubra novas conexões musicais a qualquer hora.</p>
+    
+    <!-- Link configurado com a tag de URL do Django -->
+    <a href="{% url 'musicas:lista' %}" class="play-btn" style="margin: 0 auto; text-decoration: none;">
+        <i class="fas fa-arrow-right" style="color: #1e3c72;"></i>
+    </a>
+</div>
+{% endblock %}

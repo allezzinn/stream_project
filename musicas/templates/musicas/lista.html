@@ -1,0 +1,39 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block title %}Sua Playlist{% endblock %}
+
+{% block content %}
+<div class="playlist-container">
+    <h2 class="title" style="margin-bottom: 20px; text-align: left;">Minha Playlist</h2>
+    
+    <ul class="song-list" style="list-style: none; text-align: left;">
+        <!-- Música 1 -->
+        <li style="display: flex; align-items: center; justify-content: space-between; padding: 12px 0; border-bottom: 1px solid rgba(255,255,255,0.1);">
+            <div>
+                <h4 style="font-size: 1rem; font-weight: 600;">Neon Nights</h4>
+                <p style="font-size: 0.8rem; color: #b0c4de;">Synthwave Vibe</p>
+            </div>
+            <a href="{% url 'musicas:detalhe' %}" class="control-btn"><i class="fas fa-play-circle" style="color: #00e5ff; font-size: 1.6rem;"></i></a>
+        </li>
+        
+        <!-- Música 2 -->
+        <li style="display: flex; align-items: center; justify-content: space-between; padding: 12px 0; border-bottom: 1px solid rgba(255,255,255,0.1);">
+            <div>
+                <h4 style="font-size: 1rem; font-weight: 600;">Cyber Driver</h4>
+                <p style="font-size: 0.8rem; color: #b0c4de;">Retro Beats</p>
+            </div>
+            <a href="{% url 'musicas:detalhe' %}" class="control-btn"><i class="fas fa-play-circle" style="color: #00e5ff; font-size: 1.6rem;"></i></a>
+        </li>
+
+        <!-- Música 3 -->
+        <li style="display: flex; align-items: center; justify-content: space-between; padding: 12px 0;">
+            <div>
+                <h4 style="font-size: 1rem; font-weight: 600;">Solar Flare</h4>
+                <p style="font-size: 0.8rem; color: #b0c4de;">Lo-Fi Chill</p>
+            </div>
+            <a href="{% url 'musicas:detalhe' %}" class="control-btn"><i class="fas fa-play-circle" style="color: #00e5ff; font-size: 1.6rem;"></i></a>
+        </li>
+    </ul>
+</div>
+{% endblock %}
